@@ -42,6 +42,7 @@ jobs:
         run: |
           python3 -m pip install --quiet --upgrade pip
           python3 -m pip install --quiet faster-whisper pillow numpy yt-dlp opencv-python-headless
+          python3 -m pip install --quiet bgutil-ytdlp-pot-provider || true
 
       - name: Restore cached video, transcript and model
         uses: actions/cache/restore@v4
@@ -54,28 +55,18 @@ jobs:
           restore-keys: |
             clips-${{ env.VIDEO_ID }}-v1-
 
-      - name: Download video
+      - name: Start PO token provider
         run: |
-          mkdir -p work
-          if [ ! -s work/source.mp4 ]; then
-            rm -f work/source.mp4 work/source.mp4.part
-            ok=0
-            for args in "youtube:player_client=android_vr" "youtube:player_client=tv" "youtube:player_client=web_safari" "youtube:player_client=default,web_safari,android,ios"; do
-              echo "trying $args"
-              if yt-dlp --no-progress -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/bv*+ba/b" \
-                   --merge-output-format mp4 --extractor-args "$args" -o "work/source.mp4" "$VIDEO_URL" \
-                   && [ -s work/source.mp4 ]; then
-                ok=1
-                break
-              fi
-            done
-            if [ "$ok" != "1" ]; then
-              yt-dlp --no-progress -f "bv*+ba/b" --merge-output-format mp4 -o "work/source.mp4" "$VIDEO_URL"
-            fi
+          if command -v docker >/dev/null 2>&1; then
+            docker run --name bgutil-provider -d --init -p 127.0.0.1:4416:4416 brainicism/bgutil-ytdlp-pot-provider || true
           fi
+
+      - name: Fetch video and captions
+        run: |
+          python3 scripts/fetch_video.py
           ls -la work/
 
-      - name: Transcribe
+      - name: Transcribe (only if no captions were found)
         run: |
           if [ ! -s work/transcript.json ]; then
             python3 scripts/transcribe.py work/source.mp4 --out work --model small
