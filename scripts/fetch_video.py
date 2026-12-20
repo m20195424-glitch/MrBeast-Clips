@@ -45,14 +45,18 @@ def get(url, timeout=90):
 
 
 def curl(url, dest, timeout=900):
-    """Download with curl so a redirect chain is followed and the transfer is streamed to disk."""
+    """Download with curl so a redirect chain is followed and the transfer is streamed to disk.
+    A stalled transfer is dropped after 45 s of under 30 kB/s so one dead host can't hang the job."""
     if os.path.exists(dest):
         os.remove(dest)
     cmd = ["curl", "-L", "--fail", "-sS", "--retry", "2", "--retry-delay", "2", "-A", UA,
+           "--connect-timeout", "30", "--speed-time", "45", "--speed-limit", "30000",
            "--max-time", str(timeout), "-o", dest, url]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0:
         log(f"    curl failed ({r.returncode}): {(r.stderr or '').strip()[:200]}")
+        if os.path.exists(dest) and os.path.getsize(dest) < 300_000:
+            os.remove(dest)
         return False
     return os.path.exists(dest) and os.path.getsize(dest) > 0
 
@@ -169,7 +173,7 @@ def download_candidate(inst, fmt, dest):
         if not u:
             continue
         log(f"    trying itag {itag}: {u.split('?')[0][:90]}")
-        if curl(u, dest, 1200) and looks_like_media(dest):
+        if curl(u, dest, 300) and looks_like_media(dest):
             log(f"    ok itag {itag}: {os.path.getsize(dest) / 1e6:.1f} MB")
             return True
     return False
