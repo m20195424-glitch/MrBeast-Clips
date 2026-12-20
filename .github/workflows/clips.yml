@@ -62,6 +62,7 @@ jobs:
           fi
 
       - name: Fetch video and captions
+        timeout-minutes: 30
         run: |
           python3 scripts/fetch_video.py
           ls -la work/
@@ -74,6 +75,7 @@ jobs:
           head -5 work/transcript.txt || true
 
       - name: Cut clips
+        timeout-minutes: 180
         run: |
           if [ -f clips.json ]; then
             todo="$(python3 scripts/missing.py)"

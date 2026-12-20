@@ -1,0 +1,99 @@
+name: clips-now
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "clips.json"
+      - "scripts/**"
+      - ".github/workflows/clips-now.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clips-now
+
+env:
+  VIDEO_ID: hUYP14z7zOQ
+  VIDEO_URL: https://www.youtube.com/watch?v=hUYP14z7zOQ
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  make-clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Install Python packages
+        run: |
+          python3 -m pip install --quiet --upgrade pip
+          python3 -m pip install --quiet faster-whisper pillow numpy yt-dlp opencv-python-headless
+          python3 -m pip install --quiet bgutil-ytdlp-pot-provider || true
+
+      - name: Restore cached video, transcript and model
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            work/source.mp4
+            work/transcript.json
+            ~/.cache/huggingface
+          key: clips-${{ env.VIDEO_ID }}-v1-${{ github.run_id }}
+          restore-keys: |
+            clips-${{ env.VIDEO_ID }}-v1-
+
+      - name: Start PO token provider
+        run: |
+          if command -v docker >/dev/null 2>&1; then
+            docker run --name bgutil-provider -d --init -p 127.0.0.1:4416:4416 brainicism/bgutil-ytdlp-pot-provider || true
+          fi
+
+      - name: Fetch video and captions
+        run: |
+          python3 scripts/fetch_video.py
+          ls -la work/
+
+      - name: Transcribe (only if no captions were found)
+        run: |
+          if [ ! -s work/transcript.json ]; then
+            python3 scripts/transcribe.py work/source.mp4 --out work --model small
+          fi
+          head -5 work/transcript.txt || true
+
+      - name: Cut clips and publish each batch
+        run: python3 scripts/cut_release.py
+
+      - name: Commit transcript and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add work/transcript.txt work/peaks.txt clips/manifest.json clips/contact-sheet.jpg clips/spec-state.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update transcript and clip manifest"
+            git pull --rebase origin main || true
+            git push || true
+          fi
+
+      - name: Save cached video, transcript and model
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            work/source.mp4
+            work/transcript.json
+            ~/.cache/huggingface
+          key: clips-${{ env.VIDEO_ID }}-v1-${{ github.run_id }}
