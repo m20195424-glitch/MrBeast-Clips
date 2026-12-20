@@ -7,17 +7,17 @@
    "id": "01",
    "account": null,
    "file": "clip-01.mp4",
-   "sha256": "197ff7ead5941ee6adc6261dd0ce83042ad433079ef5e6bdcb054a38c54a0921",
-   "bytes": 16188573,
+   "sha256": "3cea2f1c0131c4d887ce175d745e80f1feb90cc8369855ecd4b457d1c9749db0",
+   "bytes": 16188982,
    "seconds": 20.4,
    "window": [
     0.0,
-    20.25
+    20.23
    ],
    "ranges": [
     [
      0.0,
-     20.45
+     20.43
     ]
    ],
    "framing": "crop",
@@ -33,17 +33,17 @@
    "id": "02",
    "account": null,
    "file": "clip-02.mp4",
-   "sha256": "50e11a57edde88e18c9823791d2b4a7f7b65d25b5a2333a6d28b7c374a080be7",
-   "bytes": 12659871,
-   "seconds": 14.1,
+   "sha256": "928a68e6c7d2ed251194d28ccdf5db2e1d8c567eb77d10e3842ec12f3785298b",
+   "bytes": 11584068,
+   "seconds": 12.7,
    "window": [
-    104.7,
+    105.24,
     125.0
    ],
    "ranges": [
     [
-     104.7,
-     118.76
+     105.24,
+     117.93
     ]
    ],
    "framing": "crop",
@@ -59,16 +59,16 @@
    "id": "03",
    "account": null,
    "file": "clip-03.mp4",
-   "sha256": "9ccf8777786886c2381ec249412e4b0b07303fe3147fbdf511c6208343eb8946",
-   "bytes": 19677357,
-   "seconds": 20.0,
+   "sha256": "5baeddc7330cfc4764f1eb7c388f1459f6539423b27c281a4fbf54c1aed1b0dc",
+   "bytes": 20099346,
+   "seconds": 20.5,
    "window": [
     59.1,
     79.39
    ],
    "ranges": [
     [
-     59.58,
+     59.1,
      79.56
     ]
    ],
@@ -85,17 +85,17 @@
    "id": "04",
    "account": null,
    "file": "clip-04.mp4",
-   "sha256": "d6b4b090d471fbb5894133715c5a13581de5b990bf9f1056d92ba222e854a0b1",
-   "bytes": 15328148,
-   "seconds": 17.6,
+   "sha256": "aba689edc7ddddcd48056be6c81ecde71cc7f9056c2ebc02adcf6028f3b3bdfb",
+   "bytes": 14933668,
+   "seconds": 17.2,
    "window": [
-    87.67,
-    105.06
+    88.0,
+    105.04
    ],
    "ranges": [
     [
-     87.67,
-     105.26
+     88.0,
+     105.24
     ]
    ],
    "framing": "crop",
@@ -111,17 +111,17 @@
    "id": "05",
    "account": null,
    "file": "clip-05.mp4",
-   "sha256": "4770556a32e652a70de836b48e1589c7f5a9b1845ae09bf4f452b7ab0c8ae14f",
-   "bytes": 13293992,
-   "seconds": 16.1,
+   "sha256": "dacedb76efcaccf0b20c85ca31e9924d679098c9c3326fa47ab1372a1cab3ee1",
+   "bytes": 11250626,
+   "seconds": 12.6,
    "window": [
     115.5,
-    134.0
+    129.66
    ],
    "ranges": [
     [
-     118.13,
-     134.2
+     117.31,
+     129.86
     ]
    ],
    "framing": "crop",
@@ -137,9 +137,9 @@
    "id": "06",
    "account": null,
    "file": "clip-06.mp4",
-   "sha256": "6e6a9d2af37af8536635457d382e464fe35d4a5065fb1d4d941ce57d4bc78819",
-   "bytes": 7044711,
-   "seconds": 15.3,
+   "sha256": "37d740a30d958c130f632f1d0e7da835ad4a88d8c92403e72d3c6c76c223709a",
+   "bytes": 8601187,
+   "seconds": 18.3,
    "window": [
     132.2,
     150.4
@@ -147,7 +147,7 @@
    "ranges": [
     [
      132.21,
-     147.52
+     150.52
     ]
    ],
    "framing": "crop",
@@ -163,17 +163,17 @@
    "id": "07",
    "account": null,
    "file": "clip-07.mp4",
-   "sha256": "59e076c2aff54c78e8a4ab0f0e25d480798205fa07e7e8332a7b00c2bef93d2d",
-   "bytes": 11377196,
-   "seconds": 18.4,
+   "sha256": "460ac2ebb7b8b9d2be3217017c5d42c502c173eb1caf6ce876fca63904df497d",
+   "bytes": 11372550,
+   "seconds": 18.3,
    "window": [
     160.7,
-    179.02
+    178.8
    ],
    "ranges": [
     [
      160.79,
-     179.22
+     179.1
     ]
    ],
    "framing": "crop",
@@ -189,9 +189,9 @@
    "id": "08",
    "account": null,
    "file": "clip-08.mp4",
-   "sha256": "377740e47b7daaf2367b6a8f8c6e08aac2e6d50c8f699e262f502213c20d03bc",
-   "bytes": 8993642,
-   "seconds": 18.2,
+   "sha256": "ad6be955d1dd848d90a565f9f9aeac1246f529dfe5bd06400aaf86584c9156b7",
+   "bytes": 9007931,
+   "seconds": 18.3,
    "window": [
     200.6,
     219.3
@@ -199,7 +199,7 @@
    "ranges": [
     [
      200.6,
-     218.85
+     218.95
     ]
    ],
    "framing": "crop",
@@ -215,8 +215,8 @@
    "id": "09",
    "account": null,
    "file": "clip-09.mp4",
-   "sha256": "2e3fc3371165097d5f2c4e47d4501d948c8bc4ad38f5d659b7a57ac566be1510",
-   "bytes": 6930112,
+   "sha256": "aa90b59d8c0870e6aca7bde1af3fccb04e492419cfa9e44744840c0349705af7",
+   "bytes": 6933266,
    "seconds": 14.8,
    "window": [
     222.7,
@@ -225,7 +225,7 @@
    "ranges": [
     [
      222.7,
-     237.51
+     237.53
     ]
    ],
    "framing": "crop",
@@ -241,16 +241,16 @@
    "id": "10",
    "account": null,
    "file": "clip-10.mp4",
-   "sha256": "0e7db714a054a8de855288f252290ce8ef19fb739cd03b4d02555a307ec609ca",
-   "bytes": 14727522,
-   "seconds": 20.6,
+   "sha256": "6ba1f6bf600f6ab41362b18587564c52e1f9e3db0146afa1eee89d438583d841",
+   "bytes": 15125004,
+   "seconds": 21.1,
    "window": [
-    252.43,
+    251.97,
     272.85
    ],
    "ranges": [
     [
-     252.43,
+     251.97,
      273.04
     ]
    ],
@@ -267,17 +267,17 @@
    "id": "11",
    "account": null,
    "file": "clip-11.mp4",
-   "sha256": "c9b6fd4eaaca691a217ddd7f323a40ab996707c1a90069d9b375b1f61712d45a",
-   "bytes": 9368060,
-   "seconds": 18.7,
+   "sha256": "11577f639b89784c022a55ad1d2c69e8f3b5b5905e0d7577ea3e3a03948a9bd7",
+   "bytes": 9404867,
+   "seconds": 18.8,
    "window": [
-    278.03,
+    277.95,
     297.0
    ],
    "ranges": [
     [
-     278.03,
-     296.71
+     277.95,
+     296.73
     ]
    ],
    "framing": "crop",
@@ -293,16 +293,16 @@
    "id": "12",
    "account": null,
    "file": "clip-12.mp4",
-   "sha256": "206ac5783359be9fdafac63b733fc7b622517780b41685ffdeae81f1fcaf4660",
-   "bytes": 10443854,
-   "seconds": 20.0,
+   "sha256": "ff4217fa0b7747d9458f192e6faceac2181ce1478956a295e43b30afbc487d2d",
+   "bytes": 10560599,
+   "seconds": 20.2,
    "window": [
     320.7,
     344.0
    ],
    "ranges": [
     [
-     320.9,
+     320.7,
      340.89
     ]
    ],
@@ -319,8 +319,8 @@
    "id": "13",
    "account": null,
    "file": "clip-13.mp4",
-   "sha256": "48f0cc097ecdc5c63035cb9af7f75a28f0ac046f1d0352c8cc22adbe649338f3",
-   "bytes": 7208731,
+   "sha256": "6d136500ea3086d574f8a7b794efa34b543bf992dceb816791cf839db32687c6",
+   "bytes": 7211787,
    "seconds": 14.0,
    "window": [
     346.5,
@@ -345,8 +345,8 @@
    "id": "14",
    "account": null,
    "file": "clip-14.mp4",
-   "sha256": "06c7181f98473898e37eb6a1b22db70e2b5994483d682ec5d9f7fa28bd25ac50",
-   "bytes": 7872528,
+   "sha256": "052159a8bbc852af5a77b8b9e097eed7d21b437d1e046508140b816c8c9078b3",
+   "bytes": 7841144,
    "seconds": 12.8,
    "window": [
     385.1,
@@ -355,7 +355,7 @@
    "ranges": [
     [
      385.1,
-     397.91
+     397.89
     ]
    ],
    "framing": "crop",
@@ -371,8 +371,8 @@
    "id": "15",
    "account": null,
    "file": "clip-15.mp4",
-   "sha256": "6ff1bbaac628bc761dbe90e5b37ad2e60eccbd2715c35cd8db968ab5ec899516",
-   "bytes": 8989151,
+   "sha256": "cde3d28d14fe03568631b00ff498f383513d401cce4fd6998b228c0f1d1ce2aa",
+   "bytes": 8990336,
    "seconds": 16.2,
    "window": [
     403.6,
@@ -397,17 +397,17 @@
    "id": "16",
    "account": null,
    "file": "clip-16.mp4",
-   "sha256": "1b138f9339b7f7b46cc6169b2f593fc76b76e771eb855f397a0bb2803a95dd24",
-   "bytes": 7645297,
-   "seconds": 11.3,
+   "sha256": "aa8b11710ba744782f25147d6c9233bcf18bf65382df3aaa2e04ac510212c08b",
+   "bytes": 7821231,
+   "seconds": 11.7,
    "window": [
     453.0,
     470.0
    ],
    "ranges": [
     [
-     453.93,
-     465.22
+     453.85,
+     465.55
     ]
    ],
    "framing": "crop",
@@ -423,16 +423,16 @@
    "id": "17",
    "account": null,
    "file": "clip-17.mp4",
-   "sha256": "6d6772433412e883df607bd76a97c007226d0839f416fea83d735a752bb66fb9",
-   "bytes": 12122110,
-   "seconds": 16.0,
+   "sha256": "e47722c45c595277ae7b74cd651a325509f7409c44b3a9ea7097425bc68e9ffe",
+   "bytes": 11925267,
+   "seconds": 15.8,
    "window": [
     470.8,
     487.45
    ],
    "ranges": [
     [
-     471.63,
+     471.89,
      487.65
     ]
    ],
@@ -449,8 +449,8 @@
    "id": "18",
    "account": null,
    "file": "clip-18.mp4",
-   "sha256": "db719930fbbaab0bc3b16f93927e2065b217bf41010a1294b02893f21456c02f",
-   "bytes": 14101019,
+   "sha256": "5f174fcd097b82940dcd127748fa7ba985798b90f6fdecbf5266936ef4e9e3f1",
+   "bytes": 14098931,
    "seconds": 22.3,
    "window": [
     489.0,
@@ -475,8 +475,8 @@
    "id": "19",
    "account": null,
    "file": "clip-19.mp4",
-   "sha256": "f619f8d40212af489c749f815fd7f9a2547982879d8748f9608b18cdc4e9f12e",
-   "bytes": 13869236,
+   "sha256": "bd1ee9a1ac82e3de969aebfd30da51c2ca28d3cff714b7af9eedcee8a86f00eb",
+   "bytes": 13875804,
    "seconds": 20.4,
    "window": [
     511.3,
@@ -501,8 +501,8 @@
    "id": "20",
    "account": null,
    "file": "clip-20.mp4",
-   "sha256": "076e61aeaafbb99ff74f640d64918ebb34105df58e2367a2c97bfc8bf7dfba0a",
-   "bytes": 14000577,
+   "sha256": "aebb16269567dd4e43af708ff688d69e48e3395c7f68e7ec253355c4de07fbec",
+   "bytes": 13999569,
    "seconds": 20.6,
    "window": [
     533.7,
@@ -527,8 +527,8 @@
    "id": "21",
    "account": null,
    "file": "clip-21.mp4",
-   "sha256": "e014b7f2075732ff06487c193bbc4d78d0f9a5dcfdc1afc14ed2c857daf4a074",
-   "bytes": 14084920,
+   "sha256": "453750d169b72e75e02380b6bf4d7925a5863a0f9543d08cc4a51cfff2e4e96d",
+   "bytes": 13932729,
    "seconds": 20.1,
    "window": [
     553.1,
@@ -537,7 +537,7 @@
    "ranges": [
     [
      553.1,
-     573.22
+     573.16
     ]
    ],
    "framing": "crop",
@@ -553,8 +553,8 @@
    "id": "22",
    "account": null,
    "file": "clip-22.mp4",
-   "sha256": "099051f9f02cbc9dd817275f8ad22e0b13b93782a407c18516e64a97a54fe81a",
-   "bytes": 11176878,
+   "sha256": "4b3f23982219f8b8352e635fdd66dab04fa341c8fd4416e792e688be5c3cfdbb",
+   "bytes": 11158961,
    "seconds": 17.8,
    "window": [
     573.2,
@@ -579,16 +579,16 @@
    "id": "23",
    "account": null,
    "file": "clip-23.mp4",
-   "sha256": "100ae92361d8a02ac90b44b87e22b4614b874c5812fff0b155f12d666750ff86",
-   "bytes": 14229200,
+   "sha256": "db4c8477168f7dc296d9521073504ea0be6f606aeaf551c9e8c1ecf2631ac594",
+   "bytes": 14239331,
    "seconds": 17.9,
    "window": [
-    590.08,
+    590.06,
     611.0
    ],
    "ranges": [
     [
-     590.08,
+     590.06,
      607.98
     ]
    ],
@@ -605,8 +605,8 @@
    "id": "24",
    "account": null,
    "file": "clip-24.mp4",
-   "sha256": "57b11868a1384f13811616871d93cf278bc10358394e98b50aa325f37f016c00",
-   "bytes": 18891830,
+   "sha256": "fb22f7595f70e2f48a8c1045a7161ebc58c8cd85e21936453b6bee95623934b7",
+   "bytes": 18917088,
    "seconds": 24.6,
    "window": [
     610.68,
@@ -631,17 +631,17 @@
    "id": "25",
    "account": null,
    "file": "clip-25.mp4",
-   "sha256": "fb0e8c292ecee5f3821b61462307ce66aaa8445f989a969acda2a2d78d17eaa1",
-   "bytes": 15372989,
-   "seconds": 19.6,
+   "sha256": "fc8d67eb7141b637cd29b4df8016be677ff42a62ae09894aacb4e8fd9636f361",
+   "bytes": 10745361,
+   "seconds": 13.5,
    "window": [
     635.05,
-    654.46
+    653.3
    ],
    "ranges": [
     [
      635.05,
-     654.66
+     648.57
     ]
    ],
    "framing": "crop",
@@ -657,8 +657,8 @@
    "id": "26",
    "account": null,
    "file": "clip-26.mp4",
-   "sha256": "cbc034b889d4a4d1980e9f734466fe2d6e8e64c5478054dd6704bce310f0e055",
-   "bytes": 12680804,
+   "sha256": "d7bce79bf5e8c09673b98391a1aaee50455385db1b2ea6f2ddcf6258655ba410",
+   "bytes": 12645831,
    "seconds": 18.8,
    "window": [
     656.4,
@@ -666,8 +666,8 @@
    ],
    "ranges": [
     [
-     656.41,
-     675.19
+     656.4,
+     675.17
     ]
    ],
    "framing": "crop",
@@ -683,16 +683,16 @@
    "id": "27",
    "account": null,
    "file": "clip-27.mp4",
-   "sha256": "af8d843e1551ffbbe714fcf0f4b80ae23fa94a39eacef20e3fba13e029fa7115",
-   "bytes": 11000374,
-   "seconds": 18.7,
+   "sha256": "460a6075fe235ad62bab7108c2a858ffa1e95d131eb7a4360bd9c0b87329ebef",
+   "bytes": 10998020,
+   "seconds": 18.6,
    "window": [
-    679.05,
+    679.07,
     697.7
    ],
    "ranges": [
     [
-     679.05,
+     679.07,
      697.71
     ]
    ],
@@ -709,8 +709,8 @@
    "id": "28",
    "account": null,
    "file": "clip-28.mp4",
-   "sha256": "00dd394f6719e06b6720d8aed7e16589e21cc8ae709589979f07a07ecdf0cab8",
-   "bytes": 12398952,
+   "sha256": "a810b8227e5c9bb31f3231d669f295ec71e8ce1b26d95c08f5e5c95ad77c83c7",
+   "bytes": 12389044,
    "seconds": 16.8,
    "window": [
     701.1,
@@ -719,7 +719,7 @@
    "ranges": [
     [
      701.1,
-     717.89
+     717.87
     ]
    ],
    "framing": "crop",
@@ -735,16 +735,16 @@
    "id": "29",
    "account": null,
    "file": "clip-29.mp4",
-   "sha256": "0da1ac269aa777defe417649b11bc59c913fe3b528798fe744bd864a84ac00ea",
-   "bytes": 14468150,
-   "seconds": 23.2,
+   "sha256": "807d662a52aa7ace9c26830be7f30c9da13d649e55b55dcd0f95d568d0d38ae1",
+   "bytes": 14490394,
+   "seconds": 23.3,
    "window": [
     731.0,
     754.06
    ],
    "ranges": [
     [
-     731.01,
+     731.0,
      754.26
     ]
    ],
@@ -761,17 +761,17 @@
    "id": "30",
    "account": null,
    "file": "clip-30.mp4",
-   "sha256": "128913ed887eaf1d4cb0fe472d0726d256bd235942e13fd0bdd42e921e4cc41f",
-   "bytes": 11387450,
-   "seconds": 20.6,
+   "sha256": "8cbb623f0c25d0a1865c31b56b90d1ef211819d2a8c2ef01850e64bc14a6ec8c",
+   "bytes": 11435414,
+   "seconds": 20.7,
    "window": [
     761.8,
     783.8
    ],
    "ranges": [
     [
-     761.87,
-     782.48
+     761.8,
+     782.46
     ]
    ],
    "framing": "crop",
@@ -787,8 +787,8 @@
    "id": "31",
    "account": null,
    "file": "clip-31.mp4",
-   "sha256": "a9833f9e4b1cc3673b7d293c343466d12678b94d591cf0f63a44bddcd332e9b3",
-   "bytes": 9845663,
+   "sha256": "0a59cc563194379178fd4c707bdeabc0567bee78616ca8bf05531b64854f69ab",
+   "bytes": 9849669,
    "seconds": 21.1,
    "window": [
     788.0,
@@ -813,8 +813,8 @@
    "id": "32",
    "account": null,
    "file": "clip-32.mp4",
-   "sha256": "60bb1d3d1e84e2bd6b5c9ea2960df51a1a6ded95229e11ed1ee270a332c055bf",
-   "bytes": 10205868,
+   "sha256": "4326503cca4c0dd79731252991bf957717a41b4b1176a32b97434709f7d740fd",
+   "bytes": 10154910,
    "seconds": 22.6,
    "window": [
     811.5,
@@ -839,17 +839,17 @@
    "id": "33",
    "account": null,
    "file": "clip-33.mp4",
-   "sha256": "62b07ed8b5e94b1a488e5732a25ef8a7805d556c885bd6205c8251882bc977d5",
-   "bytes": 12650452,
+   "sha256": "1589c1f74306c060894c8f08edd991e8b34e4f0afc6ef7e54af39aadb6351f5e",
+   "bytes": 12560430,
    "seconds": 25.3,
    "window": [
     832.2,
-    857.73
+    857.75
    ],
    "ranges": [
     [
-     832.63,
-     857.93
+     832.67,
+     857.95
     ]
    ],
    "framing": "crop",
@@ -865,17 +865,17 @@
    "id": "34",
    "account": null,
    "file": "clip-34.mp4",
-   "sha256": "4c9865fbcee39f6510650fe737c22c5ef08cdc1c4c593b780bce30f0b817db63",
-   "bytes": 13256843,
+   "sha256": "30dd22506938310d13b70a7d0f361b482871c03d52eaa7aae06ba3f6d3c078dc",
+   "bytes": 13334614,
    "seconds": 25.6,
    "window": [
     877.8,
-    906.67
+    906.71
    ],
    "ranges": [
     [
      881.26,
-     906.87
+     906.91
     ]
    ],
    "framing": "crop",
@@ -891,17 +891,17 @@
    "id": "35",
    "account": null,
    "file": "clip-35.mp4",
-   "sha256": "45eb6f8f517fc2d786a1287c68d79e512551356cd214b66e90413c111d1eaacb",
-   "bytes": 11336071,
-   "seconds": 16.9,
+   "sha256": "abe22001029a9427862ec710d2a7f9189e8f5f1b053c1fff4561b9f4f2c84dd8",
+   "bytes": 11446547,
+   "seconds": 17.0,
    "window": [
-    914.57,
+    914.51,
     933.4
    ],
    "ranges": [
     [
-     914.57,
-     931.52
+     914.51,
+     931.54
     ]
    ],
    "framing": "crop",
@@ -917,17 +917,17 @@
    "id": "36",
    "account": null,
    "file": "clip-36.mp4",
-   "sha256": "f9ded7982a3cc15a7f14722ef558fed83b031cb5421f47cc67c1823e8d363f6c",
-   "bytes": 12281279,
+   "sha256": "7fb0b02e96babc14b91059afb5c5b2fe21a22c1f41dde552a883bfb654eedc2c",
+   "bytes": 12353258,
    "seconds": 19.6,
    "window": [
     945.3,
-    964.66
+    964.68
    ],
    "ranges": [
     [
      945.3,
-     964.86
+     964.88
     ]
    ],
    "framing": "crop",
@@ -943,16 +943,16 @@
    "id": "37",
    "account": null,
    "file": "clip-37.mp4",
-   "sha256": "cc842b6f4b81dad06f8afd1f9516111a96159cd9d0b95762adbae8bb84a9fc52",
-   "bytes": 15438508,
+   "sha256": "f2f511c9144866735c74f26642e1b23729f7f62313e2895eb6bc03ad208babf8",
+   "bytes": 15417258,
    "seconds": 22.4,
    "window": [
-    974.6,
+    974.62,
     997.0
    ],
    "ranges": [
     [
-     974.6,
+     974.62,
      996.98
     ]
    ],
@@ -969,16 +969,16 @@
    "id": "38",
    "account": null,
    "file": "clip-38.mp4",
-   "sha256": "5a520648e3d8062ca9e6137c06b89bd58c8074235fbf260b752ac99d21802cb4",
-   "bytes": 16352689,
-   "seconds": 26.6,
+   "sha256": "bd06cfd2c7e6337f5ba9a4d6d448563131c6b37886c725923a65a6ed26f6816f",
+   "bytes": 16743882,
+   "seconds": 27.0,
    "window": [
-    997.0,
-    1023.54
+    996.68,
+    1023.56
    ],
    "ranges": [
     [
-     997.0,
+     996.68,
      1023.65
     ]
    ],
@@ -995,17 +995,17 @@
    "id": "39",
    "account": null,
    "file": "clip-39.mp4",
-   "sha256": "f88b86f791be88b551dbcf21678a50323ad04b6deffe120907bdf43ef975e823",
-   "bytes": 13416279,
+   "sha256": "ef00a14222a7cfd14137f03a726906f05d462478d8d9344898af03e693ae1fe4",
+   "bytes": 13358865,
    "seconds": 23.4,
    "window": [
     1022.4,
-    1045.67
+    1045.65
    ],
    "ranges": [
     [
-     1022.45,
-     1045.87
+     1022.47,
+     1045.85
     ]
    ],
    "framing": "crop",
@@ -1021,17 +1021,17 @@
    "id": "40",
    "account": null,
    "file": "clip-40.mp4",
-   "sha256": "e47b44c42052cbb5b7d8a16cdf5f78a99e558635113d12bdb1be90dcd8195c78",
-   "bytes": 18519011,
-   "seconds": 29.8,
+   "sha256": "3feb5f0aca228241fc272a580254f95845ee712d2a4eb63d711321c632ccde0b",
+   "bytes": 18510341,
+   "seconds": 29.7,
    "window": [
     1045.79,
-    1075.39
+    1075.33
    ],
    "ranges": [
     [
      1045.79,
-     1075.57
+     1075.53
     ]
    ],
    "framing": "crop",
@@ -1047,16 +1047,16 @@
    "id": "41",
    "account": null,
    "file": "clip-41.mp4",
-   "sha256": "1a86dd43fd2d021659f57e5684058a9007f13b3e1d8ca23847492822e9a58ed8",
-   "bytes": 15919601,
-   "seconds": 24.2,
+   "sha256": "505c6302f74c50dd03e6f9e3b3ae5656a9ec0911fbb27713e681506145c8ede3",
+   "bytes": 15899902,
+   "seconds": 24.1,
    "window": [
     1075.0,
     1103.69
    ],
    "ranges": [
     [
-     1079.72,
+     1079.76,
      1103.89
     ]
    ],
@@ -1073,17 +1073,17 @@
    "id": "42",
    "account": null,
    "file": "clip-42.mp4",
-   "sha256": "8b14ea3e6d9dafc9eaac7bf31dc9fbaf262a59eb17cd33ea2cb2395c8b7c7c24",
-   "bytes": 18052719,
-   "seconds": 20.1,
+   "sha256": "0fa8d17f33ed1046d7096e8d62e07feb8c581893d3041e8ea1e25160e8566b51",
+   "bytes": 17831529,
+   "seconds": 20.2,
    "window": [
-    1110.87,
-    1130.81
+    1110.85,
+    1130.87
    ],
    "ranges": [
     [
-     1110.87,
-     1131.01
+     1110.85,
+     1131.07
     ]
    ],
    "framing": "crop",
@@ -1099,17 +1099,17 @@
    "id": "43",
    "account": null,
    "file": "clip-43.mp4",
-   "sha256": "e539eec108baf5b3c064383fad86fb85032d98708085f850272ee4f6418f32d5",
-   "bytes": 17102431,
-   "seconds": 21.6,
+   "sha256": "f2cb8ba6501b6678aa63870f58b749cedc475342d877acde7d229b19f4d15126",
+   "bytes": 17040585,
+   "seconds": 21.5,
    "window": [
     1146.1,
-    1167.85
+    1167.87
    ],
    "ranges": [
     [
-     1146.44,
-     1168.05
+     1146.52,
+     1168.07
     ]
    ],
    "framing": "crop",
@@ -1125,16 +1125,16 @@
    "id": "44",
    "account": null,
    "file": "clip-44.mp4",
-   "sha256": "4613a53041f719e5f63db8e2eae7b69c5482a4b16ba83d4daa3e86446c44c5a1",
-   "bytes": 19138821,
-   "seconds": 24.2,
+   "sha256": "d97435bab6b9732f6fff68ead4fedf52bf65237e6a8c10ff5910ba5089170b83",
+   "bytes": 20315545,
+   "seconds": 24.8,
    "window": [
     1165.4,
     1189.96
    ],
    "ranges": [
     [
-     1165.94,
+     1165.4,
      1190.16
     ]
    ],
@@ -1151,16 +1151,16 @@
    "id": "45",
    "account": null,
    "file": "clip-45.mp4",
-   "sha256": "1d1f863b5f81e4c24819688fc79230d35ee4e1094caf4c0793dc50d99c30452f",
-   "bytes": 20050894,
-   "seconds": 32.2,
+   "sha256": "55ba27ed8ab06500d41aeebea66b4b3f45b25f0e0a4452f565e1a97e9f287843",
+   "bytes": 20094549,
+   "seconds": 32.3,
    "window": [
-    1192.81,
+    1192.71,
     1224.78
    ],
    "ranges": [
     [
-     1192.81,
+     1192.71,
      1224.98
     ]
    ],
@@ -1177,16 +1177,16 @@
    "id": "46",
    "account": null,
    "file": "clip-46.mp4",
-   "sha256": "e54b7981fed34256ddf0fa9371bf960a169f5eceb09a3dd666d90b60c1299cca",
-   "bytes": 6778540,
-   "seconds": 9.9,
+   "sha256": "c53b6ce245c85398871b8c045a8bcf75aa402a9f8e9ed9c3039d66e116536174",
+   "bytes": 6682911,
+   "seconds": 9.8,
    "window": [
     1248.8,
     1259.73
    ],
    "ranges": [
     [
-     1250.06,
+     1250.12,
      1259.93
     ]
    ],
@@ -1203,21 +1203,21 @@
    "id": "47",
    "account": null,
    "file": "clip-47.mp4",
-   "sha256": "907d3278c76a4d71b172b0475e6816836cea415e4145b7b9ccfdcbe5b5a85361",
-   "bytes": 12048037,
-   "seconds": 20.7,
+   "sha256": "82f4dac73985fa5ae6ea7f0e4401be3b241e7922053276bc44137e43bee57f2b",
+   "bytes": 15856506,
+   "seconds": 27.4,
    "window": [
-    1261.4,
-    1282.0
+    1259.97,
+    1287.2
    ],
    "ranges": [
     [
-     1261.46,
-     1282.2
+     1259.97,
+     1287.35
     ]
    ],
    "framing": "crop",
-   "hook": "A pickle versus a hot dog",
+   "hook": "Pickle versus hotdog for $250,000",
    "on_screen": {
     "disclosure": null,
     "disclosure_seconds": 0,
@@ -1229,17 +1229,17 @@
    "id": "48",
    "account": null,
    "file": "clip-48.mp4",
-   "sha256": "690ba57dd631cfbf4425c4a82412b0bc09fd34fd820e8dcc527286acbcb21bdf",
-   "bytes": 19090943,
-   "seconds": 24.8,
+   "sha256": "e6f4dc537e2781c6eff02c447a7eeb1bd3679e7a090e9b896d362d03f961ed07",
+   "bytes": 19072746,
+   "seconds": 24.7,
    "window": [
     1299.2,
-    1324.87
+    1324.89
    ],
    "ranges": [
     [
-     1300.22,
-     1324.98
+     1300.24,
+     1324.96
     ]
    ],
    "framing": "crop",
@@ -1255,16 +1255,16 @@
    "id": "49",
    "account": null,
    "file": "clip-49.mp4",
-   "sha256": "25f5071adefd61dc9a787df61b9ffaafffe34722763f1cbde545a8668c9b8e4c",
-   "bytes": 23164150,
-   "seconds": 26.9,
+   "sha256": "5117aa36125f9da683a55768469e0b394e856193ff22fbfc94919efb3eb310fd",
+   "bytes": 23799880,
+   "seconds": 28.0,
    "window": [
-    1326.0,
+    1324.9,
     1352.6
    ],
    "ranges": [
     [
-     1326.0,
+     1324.9,
      1352.9
     ]
    ],
@@ -1281,8 +1281,8 @@
    "id": "50",
    "account": null,
    "file": "clip-50.mp4",
-   "sha256": "c50a84763c13e51bb6e55852e5b1719f1af04f6f9021d7369b23c4209a051200",
-   "bytes": 21118385,
+   "sha256": "b24ce82a514952a5e9dae5b0bdccf6af636529be9f32ffa24a7882e00932f312",
+   "bytes": 21061799,
    "seconds": 27.0,
    "window": [
     1352.8,
@@ -1290,7 +1290,7 @@
    ],
    "ranges": [
     [
-     1352.9,
+     1352.94,
      1379.89
     ]
    ],
@@ -1305,8 +1305,5 @@
   }
  ],
  "contactSheet": "contact-sheet.jpg",
- "warnings": [
-  "clip 47 starts mid-sentence: 'for a quarter of a'. Move it, or set \"snap\": false if this clause stands alone on purpose",
-  "clip 49 starts mid-sentence: 'believe I won on Fortnite.'. Move it, or set \"snap\": false if this clause stands alone on purpose"
- ]
+ "warnings": []
 }
