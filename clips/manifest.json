@@ -1,0 +1,2337 @@
+{
+ "video": "../work/source.mp4",
+ "video_sha256": "fd5a3e0d3873280c74d444e3c52115328628a3b06f07460e5c01256e1440600a",
+ "campaign": null,
+ "clips": [
+  {
+   "id": "01",
+   "account": null,
+   "file": "clip-01.mp4",
+   "sha256": "ec4a72925ac54a5267c1224981ab1813431796ae762c427fe1545608f2bb3212",
+   "bytes": 14721791,
+   "seconds": 19.0,
+   "window": [
+    0.0,
+    19.97
+   ],
+   "ranges": [
+    [
+     0.0,
+     4.04
+    ],
+    [
+     4.78,
+     10.75
+    ],
+    [
+     11.21,
+     20.17
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Real-life video games for $250,000",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-01-cover.jpg"
+  },
+  {
+   "id": "02",
+   "account": null,
+   "file": "clip-02.mp4",
+   "sha256": "515772774afa680a309f423c395917cb5cfe889455290e586d1a8880b366f00f",
+   "bytes": 6061022,
+   "seconds": 6.7,
+   "window": [
+    104.71,
+    125.79
+   ],
+   "ranges": [
+    [
+     104.71,
+     104.96
+    ],
+    [
+     115.45,
+     117.02
+    ],
+    [
+     117.25,
+     117.94
+    ],
+    [
+     118.55,
+     119.14
+    ],
+    [
+     120.71,
+     121.44
+    ],
+    [
+     121.65,
+     122.06
+    ],
+    [
+     122.28,
+     122.7
+    ],
+    [
+     123.95,
+     125.99
+    ]
+   ],
+   "framing": "crop",
+   "hook": "He got hit by his own green shell",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-02-cover.jpg"
+  },
+  {
+   "id": "03",
+   "account": null,
+   "file": "clip-03.mp4",
+   "sha256": "b88fcd996a1ee9a94b86bbb7a4d3c781251180f77b2b2a269db70caca0e0b6b6",
+   "bytes": 16505206,
+   "seconds": 16.8,
+   "window": [
+    58.72,
+    79.22
+   ],
+   "ranges": [
+    [
+     58.72,
+     60.86
+    ],
+    [
+     63.05,
+     66.23
+    ],
+    [
+     66.95,
+     67.36
+    ],
+    [
+     67.68,
+     70.5
+    ],
+    [
+     70.88,
+     77.78
+    ],
+    [
+     78.05,
+     79.42
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Green shells, in real life",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-03-cover.jpg"
+  },
+  {
+   "id": "04",
+   "account": null,
+   "file": "clip-04.mp4",
+   "sha256": "1d3d50d8fd0b9d5efea4e7b3a30d9335708a1194f59f368d1d0b6641ae00c3e2",
+   "bytes": 13482063,
+   "seconds": 15.6,
+   "window": [
+    87.25,
+    104.89
+   ],
+   "ranges": [
+    [
+     87.25,
+     87.59
+    ],
+    [
+     88.05,
+     91.39
+    ],
+    [
+     91.61,
+     94.29
+    ],
+    [
+     95.25,
+     99.7
+    ],
+    [
+     100.28,
+     105.09
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Finish behind him and you're out",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-04-cover.jpg"
+  },
+  {
+   "id": "05",
+   "account": null,
+   "file": "clip-05.mp4",
+   "sha256": "2fc776556087463fa1bce3bb7f65a25dc9da6b5cf1be0fe1c00121d14dc16a76",
+   "bytes": 8455372,
+   "seconds": 9.0,
+   "window": [
+    116.07,
+    129.41
+   ],
+   "ranges": [
+    [
+     116.07,
+     117.02
+    ],
+    [
+     117.25,
+     117.94
+    ],
+    [
+     118.55,
+     119.14
+    ],
+    [
+     120.71,
+     121.44
+    ],
+    [
+     121.65,
+     122.06
+    ],
+    [
+     122.28,
+     122.7
+    ],
+    [
+     123.95,
+     125.86
+    ],
+    [
+     126.31,
+     129.62
+    ]
+   ],
+   "framing": "crop",
+   "hook": "He knocked out everyone behind him",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-05-cover.jpg"
+  },
+  {
+   "id": "06",
+   "account": null,
+   "file": "clip-06.mp4",
+   "sha256": "c90b155f5a8403690ae001e61e5a8b5af9d6abb147c276406e1e0a362a6c2e19",
+   "bytes": 7798086,
+   "seconds": 15.3,
+   "window": [
+    132.2,
+    150.23
+   ],
+   "ranges": [
+    [
+     132.23,
+     138.43
+    ],
+    [
+     138.68,
+     145.19
+    ],
+    [
+     145.51,
+     145.83
+    ],
+    [
+     146.02,
+     147.26
+    ],
+    [
+     148.91,
+     149.51
+    ],
+    [
+     149.98,
+     150.44
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Nuke Town, built in real life",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-06-cover.jpg"
+  },
+  {
+   "id": "07",
+   "account": null,
+   "file": "clip-07.mp4",
+   "sha256": "aeb490d7cf830e620c65c1befd2bcaa7175baaeb947e071ff77cb96e77f9b4a1",
+   "bytes": 8960946,
+   "seconds": 14.2,
+   "window": [
+    160.71,
+    178.85
+   ],
+   "ranges": [
+    [
+     160.71,
+     160.96
+    ],
+    [
+     161.65,
+     162.57
+    ],
+    [
+     163.28,
+     165.41
+    ],
+    [
+     165.75,
+     168.08
+    ],
+    [
+     168.51,
+     172.53
+    ],
+    [
+     172.91,
+     173.59
+    ],
+    [
+     173.95,
+     175.73
+    ],
+    [
+     176.71,
+     177.52
+    ],
+    [
+     177.81,
+     179.06
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Paintball, with Call of Duty sounds",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-07-cover.jpg"
+  },
+  {
+   "id": "08",
+   "account": null,
+   "file": "clip-08.mp4",
+   "sha256": "53897ffc1760a72dd418971d717db64334d06e021982709a110d1d23d7ecd922",
+   "bytes": 5205145,
+   "seconds": 10.5,
+   "window": [
+    200.08,
+    218.64
+   ],
+   "ranges": [
+    [
+     200.08,
+     203.26
+    ],
+    [
+     207.28,
+     210.22
+    ],
+    [
+     210.51,
+     211.32
+    ],
+    [
+     213.41,
+     214.6
+    ],
+    [
+     216.48,
+     218.84
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Sniped from across the map",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-08-cover.jpg"
+  },
+  {
+   "id": "09",
+   "account": null,
+   "file": "clip-09.mp4",
+   "sha256": "9d3d51e8609ae30184967d995af62e2c094ba1b994f4aeec56185e787661e59d",
+   "bytes": 2920747,
+   "seconds": 6.5,
+   "window": [
+    222.7,
+    241.21
+   ],
+   "ranges": [
+    [
+     222.7,
+     224.56
+    ],
+    [
+     226.11,
+     228.16
+    ],
+    [
+     230.68,
+     232.41
+    ],
+    [
+     240.58,
+     241.49
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Mr. Money gets looted",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-09-cover.jpg"
+  },
+  {
+   "id": "10",
+   "account": null,
+   "file": "clip-10.mp4",
+   "sha256": "9aa08e0654e18c118cf41c511821eb7ac3c3173807964ec46dc2af181c20bfa5",
+   "bytes": 15052127,
+   "seconds": 20.5,
+   "window": [
+    252.3,
+    273.15
+   ],
+   "ranges": [
+    [
+     252.65,
+     267.58
+    ],
+    [
+     267.8,
+     273.35
+    ]
+   ],
+   "framing": "crop",
+   "hook": "A town built inside another city",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-10-cover.jpg"
+  },
+  {
+   "id": "11",
+   "account": null,
+   "file": "clip-11.mp4",
+   "sha256": "937d7db732f758e785af2eae35e3d7187eccf6a5a00c9472dd98db4fd33bba6f",
+   "bytes": 7428729,
+   "seconds": 14.4,
+   "window": [
+    277.81,
+    296.52
+   ],
+   "ranges": [
+    [
+     277.81,
+     288.85
+    ],
+    [
+     289.68,
+     290.3
+    ],
+    [
+     292.85,
+     294.19
+    ],
+    [
+     294.48,
+     295.1
+    ],
+    [
+     295.98,
+     296.72
+    ]
+   ],
+   "framing": "crop",
+   "hook": "She's here to win for her country",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-11-cover.jpg"
+  },
+  {
+   "id": "12",
+   "account": null,
+   "file": "clip-12.mp4",
+   "sha256": "4148b8e0dc3495523561cfc919a47e98a01bc5bf3cb4ae11bb23dc8dae1b4021",
+   "bytes": 9292426,
+   "seconds": 16.8,
+   "window": [
+    321.46,
+    345.33
+   ],
+   "ranges": [
+    [
+     321.46,
+     322.33
+    ],
+    [
+     322.75,
+     326.74
+    ],
+    [
+     326.95,
+     335.98
+    ],
+    [
+     337.55,
+     338.88
+    ],
+    [
+     339.61,
+     340.74
+    ],
+    [
+     345.08,
+     345.53
+    ]
+   ],
+   "framing": "crop",
+   "hook": "He escaped North Korea twice",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-12-cover.jpg"
+  },
+  {
+   "id": "13",
+   "account": null,
+   "file": "clip-13.mp4",
+   "sha256": "a5e4ec17d8407968d847e24e0024ef435cfe42aec64cd6ab5543e5f278fb96c3",
+   "bytes": 4296971,
+   "seconds": 8.7,
+   "window": [
+    346.75,
+    361.02
+   ],
+   "ranges": [
+    [
+     346.75,
+     347.0
+    ],
+    [
+     347.31,
+     352.04
+    ],
+    [
+     353.01,
+     353.59
+    ],
+    [
+     353.75,
+     354.65
+    ],
+    [
+     357.05,
+     357.46
+    ],
+    [
+     358.68,
+     359.19
+    ],
+    [
+     359.88,
+     361.22
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Pinned down in the garage",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-13-cover.jpg"
+  },
+  {
+   "id": "14",
+   "account": null,
+   "file": "clip-14.mp4",
+   "sha256": "297596d20435a9e4d0fc110b82f515c6321f4761d9fb782861368ef4b89ae614",
+   "bytes": 7727854,
+   "seconds": 12.3,
+   "window": [
+    384.49,
+    403.87
+   ],
+   "ranges": [
+    [
+     384.49,
+     389.07
+    ],
+    [
+     390.68,
+     394.7
+    ],
+    [
+     394.95,
+     397.79
+    ],
+    [
+     403.18,
+     404.07
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The whole team hid behind one sign",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-14-cover.jpg"
+  },
+  {
+   "id": "15",
+   "account": null,
+   "file": "clip-15.mp4",
+   "sha256": "9c8f49972801251ac811ebcd8e4fe64da3ab35e08a842591d65abe19e41523f6",
+   "bytes": 6730015,
+   "seconds": 12.2,
+   "window": [
+    403.69,
+    424.14
+   ],
+   "ranges": [
+    [
+     403.69,
+     405.41
+    ],
+    [
+     406.11,
+     406.69
+    ],
+    [
+     407.45,
+     409.01
+    ],
+    [
+     410.68,
+     411.76
+    ],
+    [
+     412.25,
+     412.66
+    ],
+    [
+     413.18,
+     414.07
+    ],
+    [
+     414.68,
+     415.37
+    ],
+    [
+     417.41,
+     418.35
+    ],
+    [
+     419.75,
+     421.27
+    ],
+    [
+     421.58,
+     424.42
+    ]
+   ],
+   "framing": "crop",
+   "hook": "They ran straight into each other",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-15-cover.jpg"
+  },
+  {
+   "id": "16",
+   "account": null,
+   "file": "clip-16.mp4",
+   "sha256": "0bd22d667947106d443aba4dd40e5c8cd50bc9d2ed176228be4d9606ce86d9ce",
+   "bytes": 7307660,
+   "seconds": 10.2,
+   "window": [
+    452.32,
+    470.0
+   ],
+   "ranges": [
+    [
+     452.32,
+     452.57
+    ],
+    [
+     453.01,
+     453.58
+    ],
+    [
+     453.95,
+     457.33
+    ],
+    [
+     457.91,
+     458.36
+    ],
+    [
+     458.91,
+     459.9
+    ],
+    [
+     460.21,
+     463.12
+    ],
+    [
+     463.48,
+     465.18
+    ]
+   ],
+   "framing": "crop",
+   "hook": "They're about to blow up the city",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-16-cover.jpg"
+  },
+  {
+   "id": "17",
+   "account": null,
+   "file": "clip-17.mp4",
+   "sha256": "4c6cb5a19a4b4c04f00cec98f36c6dfa335cc868e1803a67ee0226c5ef6437b5",
+   "bytes": 12963063,
+   "seconds": 16.6,
+   "window": [
+    470.8,
+    490.66
+   ],
+   "ranges": [
+    [
+     470.8,
+     477.32
+    ],
+    [
+     477.71,
+     479.76
+    ],
+    [
+     480.38,
+     480.8
+    ],
+    [
+     481.81,
+     482.76
+    ],
+    [
+     483.81,
+     487.1
+    ],
+    [
+     487.45,
+     490.86
+    ]
+   ],
+   "framing": "crop",
+   "hook": "They blew up the entire city",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-17-cover.jpg"
+  },
+  {
+   "id": "18",
+   "account": null,
+   "file": "clip-18.mp4",
+   "sha256": "e503054e3a13bed53b9da6661eae94c59db6fa6bfc06a49c04a2f99db703822b",
+   "bytes": 11924843,
+   "seconds": 18.5,
+   "window": [
+    489.0,
+    511.16
+   ],
+   "ranges": [
+    [
+     489.03,
+     490.73
+    ],
+    [
+     491.61,
+     494.77
+    ],
+    [
+     496.38,
+     500.73
+    ],
+    [
+     501.45,
+     504.28
+    ],
+    [
+     504.58,
+     505.41
+    ],
+    [
+     505.68,
+     511.36
+    ]
+   ],
+   "framing": "crop",
+   "hook": "A giant Minecraft gold pyramid",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-18-cover.jpg"
+  },
+  {
+   "id": "19",
+   "account": null,
+   "file": "clip-19.mp4",
+   "sha256": "7defc1b3722289aee21697dda6537ed6ded1a4f162843cf245ff8bc4832a22c6",
+   "bytes": 12040921,
+   "seconds": 17.6,
+   "window": [
+    510.98,
+    531.26
+   ],
+   "ranges": [
+    [
+     510.98,
+     512.05
+    ],
+    [
+     512.55,
+     513.86
+    ],
+    [
+     514.31,
+     515.24
+    ],
+    [
+     515.78,
+     516.25
+    ],
+    [
+     516.33,
+     517.53
+    ],
+    [
+     517.78,
+     518.56
+    ],
+    [
+     518.85,
+     521.11
+    ],
+    [
+     521.48,
+     522.56
+    ],
+    [
+     522.91,
+     531.46
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Crafting tools on a giant table",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-19-cover.jpg"
+  },
+  {
+   "id": "20",
+   "account": null,
+   "file": "clip-20.mp4",
+   "sha256": "b36fb199211e9d680a3e99d993c3383202c5d5ea70c9815370987a7c92536238",
+   "bytes": 13357553,
+   "seconds": 20.0,
+   "window": [
+    534.02,
+    554.15
+   ],
+   "ranges": [
+    [
+     534.02,
+     535.61
+    ],
+    [
+     535.91,
+     554.35
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Pink team has never played Minecraft",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-20-cover.jpg"
+  },
+  {
+   "id": "21",
+   "account": null,
+   "file": "clip-21.mp4",
+   "sha256": "68add07d2e620804fca71991606ebddc2aed4317c46366726ae2d37e54659f94",
+   "bytes": 12239438,
+   "seconds": 17.4,
+   "window": [
+    553.97,
+    572.85
+   ],
+   "ranges": [
+    [
+     553.97,
+     556.11
+    ],
+    [
+     556.91,
+     563.24
+    ],
+    [
+     563.55,
+     564.83
+    ],
+    [
+     565.41,
+     573.05
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Playing for his wife and son",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-21-cover.jpg"
+  },
+  {
+   "id": "22",
+   "account": null,
+   "file": "clip-22.mp4",
+   "sha256": "8d6152174752157a868da63097f6f8c1be1aea40f4136cee5b263c766414ba52",
+   "bytes": 8213725,
+   "seconds": 13.1,
+   "window": [
+    572.67,
+    587.6
+   ],
+   "ranges": [
+    [
+     572.67,
+     574.95
+    ],
+    [
+     575.28,
+     575.9
+    ],
+    [
+     576.18,
+     578.28
+    ],
+    [
+     578.51,
+     584.11
+    ],
+    [
+     584.24,
+     585.52
+    ],
+    [
+     586.28,
+     586.69
+    ],
+    [
+     586.94,
+     587.8
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Cobblestone pickaxe, real size",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-22-cover.jpg"
+  },
+  {
+   "id": "23",
+   "account": null,
+   "file": "clip-23.mp4",
+   "sha256": "86a6f8c56d02b0e56f4a778728b1b70b7819648d451529710512e0594148746f",
+   "bytes": 15024108,
+   "seconds": 19.3,
+   "window": [
+    590.8,
+    611.41
+   ],
+   "ranges": [
+    [
+     590.86,
+     591.18
+    ],
+    [
+     591.48,
+     595.16
+    ],
+    [
+     595.55,
+     607.63
+    ],
+    [
+     608.41,
+     611.62
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Fetch water to put out the fire",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-23-cover.jpg"
+  },
+  {
+   "id": "24",
+   "account": null,
+   "file": "clip-24.mp4",
+   "sha256": "3f55db9ccd4ced2df183702e685d02bc811e6a22cd63b1a1b143ead5ead44a47",
+   "bytes": 14726172,
+   "seconds": 20.3,
+   "window": [
+    611.24,
+    635.51
+   ],
+   "ranges": [
+    [
+     611.24,
+     613.85
+    ],
+    [
+     614.45,
+     617.73
+    ],
+    [
+     618.15,
+     622.35
+    ],
+    [
+     622.65,
+     624.11
+    ],
+    [
+     624.75,
+     625.16
+    ],
+    [
+     625.85,
+     626.26
+    ],
+    [
+     626.78,
+     627.97
+    ],
+    [
+     628.88,
+     630.9
+    ],
+    [
+     631.11,
+     635.81
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Breaking through the wall",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-24-cover.jpg"
+  },
+  {
+   "id": "25",
+   "account": null,
+   "file": "clip-25.mp4",
+   "sha256": "f14acb5c5b7531d4e5549fef061a2a11986c7a9aa0d60ee614b10dbf62fb7644",
+   "bytes": 11105995,
+   "seconds": 14.2,
+   "window": [
+    635.34,
+    654.29
+   ],
+   "ranges": [
+    [
+     635.34,
+     636.49
+    ],
+    [
+     637.28,
+     638.21
+    ],
+    [
+     638.42,
+     640.51
+    ],
+    [
+     640.75,
+     648.45
+    ],
+    [
+     650.15,
+     650.79
+    ],
+    [
+     651.22,
+     651.54
+    ],
+    [
+     653.11,
+     654.5
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Two teams race to the fire",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-25-cover.jpg"
+  },
+  {
+   "id": "26",
+   "account": null,
+   "file": "clip-26.mp4",
+   "sha256": "66416de82fcb9137855c9ade0cad53a5c79a2b3f08180feb4eee68d7b516068c",
+   "bytes": 9739657,
+   "seconds": 14.7,
+   "window": [
+    656.07,
+    675.02
+   ],
+   "ranges": [
+    [
+     656.07,
+     657.72
+    ],
+    [
+     658.01,
+     660.67
+    ],
+    [
+     662.18,
+     664.25
+    ],
+    [
+     664.48,
+     665.86
+    ],
+    [
+     666.91,
+     669.44
+    ],
+    [
+     670.55,
+     671.14
+    ],
+    [
+     671.36,
+     675.23
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Craft a bow and hit the target",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-26-cover.jpg"
+  },
+  {
+   "id": "27",
+   "account": null,
+   "file": "clip-27.mp4",
+   "sha256": "ba5017a097d2efc810a0bfd0c6ba3b063cc6e73af672308911e9f786c6ddab69",
+   "bytes": 9668221,
+   "seconds": 14.5,
+   "window": [
+    678.35,
+    697.13
+   ],
+   "ranges": [
+    [
+     678.35,
+     678.6
+    ],
+    [
+     678.85,
+     689.3
+    ],
+    [
+     691.95,
+     692.36
+    ],
+    [
+     693.31,
+     693.81
+    ],
+    [
+     694.21,
+     694.98
+    ],
+    [
+     695.21,
+     697.34
+    ]
+   ],
+   "framing": "crop",
+   "hook": "One step closer to $250,000",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-27-cover.jpg"
+  },
+  {
+   "id": "28",
+   "account": null,
+   "file": "clip-28.mp4",
+   "sha256": "d6b08f53c46c47108ea85a66a4e1b816199c74f61fa1ffba4590beaee627d649",
+   "bytes": 8368373,
+   "seconds": 11.0,
+   "window": [
+    701.41,
+    717.6
+   ],
+   "ranges": [
+    [
+     701.41,
+     701.66
+    ],
+    [
+     702.41,
+     703.26
+    ],
+    [
+     703.75,
+     704.35
+    ],
+    [
+     704.81,
+     705.81
+    ],
+    [
+     706.41,
+     707.83
+    ],
+    [
+     708.18,
+     708.96
+    ],
+    [
+     710.45,
+     714.48
+    ],
+    [
+     715.51,
+     716.41
+    ],
+    [
+     716.65,
+     717.8
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Everyone is shooting at once",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-28-cover.jpg"
+  },
+  {
+   "id": "29",
+   "account": null,
+   "file": "clip-29.mp4",
+   "sha256": "6976414c29d9039b1f31364946ea0113c9937a540addefea532b7fefe0c42bfb",
+   "bytes": 12962599,
+   "seconds": 20.0,
+   "window": [
+    731.0,
+    754.08
+   ],
+   "ranges": [
+    [
+     731.15,
+     740.4
+    ],
+    [
+     740.85,
+     746.07
+    ],
+    [
+     746.71,
+     749.25
+    ],
+    [
+     749.85,
+     751.42
+    ],
+    [
+     752.81,
+     754.29
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The top six turn on each other",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-29-cover.jpg"
+  },
+  {
+   "id": "30",
+   "account": null,
+   "file": "clip-30.mp4",
+   "sha256": "16c159bcb43341caf6fca1e05134fa25f8ac33905a2e8972face19637a19241e",
+   "bytes": 10742908,
+   "seconds": 19.1,
+   "window": [
+    761.8,
+    784.47
+   ],
+   "ranges": [
+    [
+     761.8,
+     765.12
+    ],
+    [
+     765.48,
+     766.12
+    ],
+    [
+     766.51,
+     771.37
+    ],
+    [
+     771.58,
+     773.07
+    ],
+    [
+     773.71,
+     777.4
+    ],
+    [
+     777.65,
+     780.62
+    ],
+    [
+     780.95,
+     782.11
+    ],
+    [
+     783.68,
+     784.67
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Real-life Among Us",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-30-cover.jpg"
+  },
+  {
+   "id": "31",
+   "account": null,
+   "file": "clip-31.mp4",
+   "sha256": "e91184ddaf59bd281ac728623c3abcf8089dc5e691e5bf458c37414397587983",
+   "bytes": 8719383,
+   "seconds": 19.5,
+   "window": [
+    788.0,
+    808.75
+   ],
+   "ranges": [
+    [
+     788.17,
+     791.7
+    ],
+    [
+     791.91,
+     796.71
+    ],
+    [
+     796.98,
+     801.64
+    ],
+    [
+     801.88,
+     806.94
+    ],
+    [
+     807.48,
+     808.95
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Gemini helps them do the tasks",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-31-cover.jpg"
+  },
+  {
+   "id": "32",
+   "account": null,
+   "file": "clip-32.mp4",
+   "sha256": "4e735fa53dc70066550f64897358765cf37b5e8bcdeb413dd76de19d7c5e44a4",
+   "bytes": 8943688,
+   "seconds": 20.1,
+   "window": [
+    811.5,
+    833.61
+   ],
+   "ranges": [
+    [
+     811.5,
+     814.42
+    ],
+    [
+     814.81,
+     818.06
+    ],
+    [
+     818.91,
+     823.73
+    ],
+    [
+     823.98,
+     829.09
+    ],
+    [
+     829.58,
+     832.21
+    ],
+    [
+     832.47,
+     833.81
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Tasks they've never done before",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-32-cover.jpg"
+  },
+  {
+   "id": "33",
+   "account": null,
+   "file": "clip-33.mp4",
+   "sha256": "e4775ebfe6017d71c46950b37f355aa7556b693102a23405d8b4f6458bf9d93b",
+   "bytes": 7930079,
+   "seconds": 17.7,
+   "window": [
+    832.2,
+    857.23
+   ],
+   "ranges": [
+    [
+     832.47,
+     833.68
+    ],
+    [
+     836.45,
+     840.95
+    ],
+    [
+     841.38,
+     844.09
+    ],
+    [
+     844.98,
+     848.69
+    ],
+    [
+     851.91,
+     857.44
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The impostor comes through the vents",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-33-cover.jpg"
+  },
+  {
+   "id": "34",
+   "account": null,
+   "file": "clip-34.mp4",
+   "sha256": "5c39193097bfdd8d19fea0d0c2133d3b7bcc5e708bb3901236ada37013b65f77",
+   "bytes": 11775583,
+   "seconds": 23.2,
+   "window": [
+    877.8,
+    906.69
+   ],
+   "ranges": [
+    [
+     878.01,
+     879.31
+    ],
+    [
+     880.18,
+     880.59
+    ],
+    [
+     881.31,
+     884.33
+    ],
+    [
+     885.11,
+     886.46
+    ],
+    [
+     886.91,
+     888.3
+    ],
+    [
+     888.65,
+     891.9
+    ],
+    [
+     892.58,
+     894.23
+    ],
+    [
+     894.78,
+     902.83
+    ],
+    [
+     903.21,
+     903.63
+    ],
+    [
+     904.48,
+     906.89
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Someone reported a dead body",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-34-cover.jpg"
+  },
+  {
+   "id": "35",
+   "account": null,
+   "file": "clip-35.mp4",
+   "sha256": "0227b1860f24c4693fee8c705b39191eb834d88b0c20f0e6a79c454e8b359991",
+   "bytes": 6849816,
+   "seconds": 9.9,
+   "window": [
+    915.6,
+    931.22
+   ],
+   "ranges": [
+    [
+     915.6,
+     915.85
+    ],
+    [
+     917.15,
+     917.56
+    ],
+    [
+     918.11,
+     918.81
+    ],
+    [
+     919.38,
+     920.65
+    ],
+    [
+     921.01,
+     921.54
+    ],
+    [
+     922.01,
+     922.94
+    ],
+    [
+     924.05,
+     925.13
+    ],
+    [
+     925.38,
+     926.16
+    ],
+    [
+     927.45,
+     931.43
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Canada was ejected into space",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-35-cover.jpg"
+  },
+  {
+   "id": "36",
+   "account": null,
+   "file": "clip-36.mp4",
+   "sha256": "6355c160277e260a7725b10d292b68343ada9d2c39af62ff2b033466051613e5",
+   "bytes": 10932918,
+   "seconds": 17.4,
+   "window": [
+    944.73,
+    964.54
+   ],
+   "ranges": [
+    [
+     944.73,
+     951.1
+    ],
+    [
+     951.41,
+     952.43
+    ],
+    [
+     953.08,
+     956.42
+    ],
+    [
+     956.68,
+     958.47
+    ],
+    [
+     959.21,
+     962.25
+    ],
+    [
+     962.85,
+     964.74
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Doing this for his mom",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-36-cover.jpg"
+  },
+  {
+   "id": "37",
+   "account": null,
+   "file": "clip-37.mp4",
+   "sha256": "2e072616649042e5a73e9406e70d9b9c277303c5659274f580fabaff1012e454",
+   "bytes": 13356221,
+   "seconds": 19.6,
+   "window": [
+    974.23,
+    996.54
+   ],
+   "ranges": [
+    [
+     974.23,
+     975.27
+    ],
+    [
+     975.55,
+     979.33
+    ],
+    [
+     979.61,
+     981.74
+    ],
+    [
+     982.25,
+     984.36
+    ],
+    [
+     984.65,
+     987.67
+    ],
+    [
+     988.08,
+     990.49
+    ],
+    [
+     990.71,
+     993.36
+    ],
+    [
+     993.98,
+     994.81
+    ],
+    [
+     995.11,
+     996.75
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The final twist: $10,000 each",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-37-cover.jpg"
+  },
+  {
+   "id": "38",
+   "account": null,
+   "file": "clip-38.mp4",
+   "sha256": "daae81f3c9f14114957e45442b91a206618b57fe73dec63c195ac73372208322",
+   "bytes": 13020503,
+   "seconds": 20.7,
+   "window": [
+    996.37,
+    1023.54
+   ],
+   "ranges": [
+    [
+     996.37,
+     996.62
+    ],
+    [
+     996.85,
+     998.09
+    ],
+    [
+     998.41,
+     999.25
+    ],
+    [
+     999.81,
+     1002.8
+    ],
+    [
+     1003.05,
+     1004.13
+    ],
+    [
+     1004.75,
+     1007.03
+    ],
+    [
+     1007.25,
+     1009.98
+    ],
+    [
+     1011.05,
+     1012.07
+    ],
+    [
+     1013.05,
+     1014.11
+    ],
+    [
+     1014.41,
+     1018.45
+    ],
+    [
+     1019.71,
+     1020.36
+    ],
+    [
+     1021.21,
+     1023.75
+    ]
+   ],
+   "framing": "crop",
+   "hook": "A pinky promise on the line",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-38-cover.jpg"
+  },
+  {
+   "id": "39",
+   "account": null,
+   "file": "clip-39.mp4",
+   "sha256": "db97398f9157abb6173a4546f7a91a6360bdbf0c2ff13405b47bf836644ed785",
+   "bytes": 7577870,
+   "seconds": 12.6,
+   "window": [
+    1022.4,
+    1045.57
+   ],
+   "ranges": [
+    [
+     1022.4,
+     1023.62
+    ],
+    [
+     1024.05,
+     1024.71
+    ],
+    [
+     1025.18,
+     1026.39
+    ],
+    [
+     1026.88,
+     1027.29
+    ],
+    [
+     1027.71,
+     1030.25
+    ],
+    [
+     1030.71,
+     1031.81
+    ],
+    [
+     1035.51,
+     1037.01
+    ],
+    [
+     1041.75,
+     1045.77
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The impostor confesses",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-39-cover.jpg"
+  },
+  {
+   "id": "40",
+   "account": null,
+   "file": "clip-40.mp4",
+   "sha256": "bf5c38bd5b2f7d039bfd1a6a929458e6487a86b44d8f6ed72c4a5c504c52b338",
+   "bytes": 17266983,
+   "seconds": 28.4,
+   "window": [
+    1045.39,
+    1075.21
+   ],
+   "ranges": [
+    [
+     1045.39,
+     1055.1
+    ],
+    [
+     1055.36,
+     1056.25
+    ],
+    [
+     1057.25,
+     1059.36
+    ],
+    [
+     1059.71,
+     1075.41
+    ]
+   ],
+   "framing": "crop",
+   "hook": "They flipped the script",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-40-cover.jpg"
+  },
+  {
+   "id": "41",
+   "account": null,
+   "file": "clip-41.mp4",
+   "sha256": "a13f5baf431b00ce1ccee567bdc10e9c3cb72bd5af37369ccf95ca0daaba42c2",
+   "bytes": 16956727,
+   "seconds": 25.7,
+   "window": [
+    1075.03,
+    1103.65
+   ],
+   "ranges": [
+    [
+     1075.03,
+     1075.28
+    ],
+    [
+     1076.01,
+     1077.13
+    ],
+    [
+     1077.38,
+     1078.02
+    ],
+    [
+     1078.45,
+     1081.15
+    ],
+    [
+     1081.75,
+     1085.17
+    ],
+    [
+     1085.51,
+     1090.62
+    ],
+    [
+     1090.93,
+     1097.48
+    ],
+    [
+     1097.71,
+     1099.96
+    ],
+    [
+     1100.18,
+     1103.85
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The Fortnite finale",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-41-cover.jpg"
+  },
+  {
+   "id": "42",
+   "account": null,
+   "file": "clip-42.mp4",
+   "sha256": "07d78faa636cceebc5332e276740fa85211d46156a9b8678ac6c00f4341bd2cf",
+   "bytes": 14449901,
+   "seconds": 16.4,
+   "window": [
+    1111.1,
+    1130.76
+   ],
+   "ranges": [
+    [
+     1111.1,
+     1113.61
+    ],
+    [
+     1113.85,
+     1117.53
+    ],
+    [
+     1120.45,
+     1129.88
+    ],
+    [
+     1130.18,
+     1130.96
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Head shots only",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-42-cover.jpg"
+  },
+  {
+   "id": "43",
+   "account": null,
+   "file": "clip-43.mp4",
+   "sha256": "0e072bec390a91961a2eda317e0d7c2fdf0e6dcb1c1502d434d8b3a8ddace71e",
+   "bytes": 13338563,
+   "seconds": 16.4,
+   "window": [
+    1146.61,
+    1167.74
+   ],
+   "ranges": [
+    [
+     1146.61,
+     1147.81
+    ],
+    [
+     1148.08,
+     1154.26
+    ],
+    [
+     1154.68,
+     1157.06
+    ],
+    [
+     1161.35,
+     1167.94
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Real Fortnite sound effects",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-43-cover.jpg"
+  },
+  {
+   "id": "44",
+   "account": null,
+   "file": "clip-44.mp4",
+   "sha256": "0547a34fdd25965bd15ca7175429505d49d155eb8714f13b59f7897b5aacae0a",
+   "bytes": 16366661,
+   "seconds": 18.9,
+   "window": [
+    1165.4,
+    1189.89
+   ],
+   "ranges": [
+    [
+     1165.4,
+     1167.81
+    ],
+    [
+     1170.41,
+     1174.73
+    ],
+    [
+     1177.65,
+     1181.91
+    ],
+    [
+     1182.15,
+     1190.09
+    ]
+   ],
+   "framing": "crop",
+   "hook": "She almost got hit in the head",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-44-cover.jpg"
+  },
+  {
+   "id": "45",
+   "account": null,
+   "file": "clip-45.mp4",
+   "sha256": "5015924c3819ae548806dd587e260f9006829c5f86920496bf73e795be3f4589",
+   "bytes": 6313418,
+   "seconds": 10.4,
+   "window": [
+    1193.0,
+    1224.74
+   ],
+   "ranges": [
+    [
+     1196.01,
+     1201.93
+    ],
+    [
+     1202.21,
+     1203.47
+    ],
+    [
+     1220.81,
+     1222.57
+    ],
+    [
+     1223.51,
+     1224.95
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The storm is closing in",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-45-cover.jpg"
+  },
+  {
+   "id": "46",
+   "account": null,
+   "file": "clip-46.mp4",
+   "sha256": "3f27a124295f6478eba6273ca0a1b299119bf109c3c3fde46be61e3a6e694e33",
+   "bytes": 2898684,
+   "seconds": 4.0,
+   "window": [
+    1228.5,
+    1252.19
+   ],
+   "ranges": [
+    [
+     1236.35,
+     1237.53
+    ],
+    [
+     1249.55,
+     1252.39
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Cayman Islands versus France",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-46-cover.jpg"
+  },
+  {
+   "id": "47",
+   "account": null,
+   "file": "clip-47.mp4",
+   "sha256": "a89d023f7f7a6ec5025d9740804fd365adffe21c2b3c345292fd8965a3f0dac2",
+   "bytes": 2663130,
+   "seconds": 5.8,
+   "window": [
+    1261.4,
+    1279.3
+   ],
+   "ranges": [
+    [
+     1261.4,
+     1264.12
+    ],
+    [
+     1276.41,
+     1279.5
+    ]
+   ],
+   "framing": "crop",
+   "hook": "A pickle versus a hot dog",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-47-cover.jpg"
+  },
+  {
+   "id": "48",
+   "account": null,
+   "file": "clip-48.mp4",
+   "sha256": "ed0ce0ba9cabd66190bd7506602afbe44614174e0da54d381401667e018ce551",
+   "bytes": 14995570,
+   "seconds": 19.1,
+   "window": [
+    1299.8,
+    1324.86
+   ],
+   "ranges": [
+    [
+     1299.8,
+     1309.12
+    ],
+    [
+     1309.38,
+     1310.69
+    ],
+    [
+     1314.65,
+     1317.5
+    ],
+    [
+     1319.08,
+     1321.16
+    ],
+    [
+     1321.51,
+     1325.06
+    ]
+   ],
+   "framing": "crop",
+   "hook": "They missed each other",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-48-cover.jpg"
+  },
+  {
+   "id": "49",
+   "account": null,
+   "file": "clip-49.mp4",
+   "sha256": "f1682ed9273c2114cbb7cb852eb12ab5040eeafc200da9ad07d37a85d6ebbf9e",
+   "bytes": 20778993,
+   "seconds": 24.0,
+   "window": [
+    1326.74,
+    1352.32
+   ],
+   "ranges": [
+    [
+     1326.74,
+     1326.99
+    ],
+    [
+     1327.38,
+     1342.67
+    ],
+    [
+     1343.08,
+     1345.14
+    ],
+    [
+     1345.69,
+     1347.23
+    ],
+    [
+     1347.71,
+     1352.52
+    ]
+   ],
+   "framing": "crop",
+   "hook": "The Beast Games Season 3 trailer",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-49-cover.jpg"
+  },
+  {
+   "id": "50",
+   "account": null,
+   "file": "clip-50.mp4",
+   "sha256": "25e9b34a76eafcdbdb3ef4753dff72b65975a1cde351a38b681c29bb0fe3081b",
+   "bytes": 18934525,
+   "seconds": 24.0,
+   "window": [
+    1353.2,
+    1384.0
+   ],
+   "ranges": [
+    [
+     1353.2,
+     1355.9
+    ],
+    [
+     1356.31,
+     1358.92
+    ],
+    [
+     1359.55,
+     1362.11
+    ],
+    [
+     1362.55,
+     1363.88
+    ],
+    [
+     1364.11,
+     1366.28
+    ],
+    [
+     1366.58,
+     1368.87
+    ],
+    [
+     1369.18,
+     1373.06
+    ],
+    [
+     1373.31,
+     1379.81
+    ]
+   ],
+   "framing": "crop",
+   "hook": "Games back in the Roman Coliseum",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-50-cover.jpg"
+  }
+ ],
+ "contactSheet": "contact-sheet.jpg",
+ "warnings": [
+  "clip 46 starts mid-sentence: '<c.color000000>​​</c><c.color00BCE7><b>​ ​Whoaaa, she MISSED!! ​'. Move it, or set \"snap\": false if this clause stands alone on purpose",
+  "clip 46: only 4 s long",
+  "clip 47 starts mid-sentence: 'dog ​ ​ </b></c><c.color000000> ​'. Move it, or set \"snap\": false if this clause stands alone on purpose",
+  "clip 47: only 6 s long",
+  "clip 48: the hook repeats words spoken in the first 10 s; say something new",
+  "clip 50 starts mid-sentence: 'for the first time in'. Move it, or set \"snap\": false if this clause stands alone on purpose",
+  "clip 50 ends mid-sentence: '...​ ​ </b></c><c.color000000> ​ </c>'"
+ ]
+}
