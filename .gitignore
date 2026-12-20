@@ -1,0 +1,7 @@
+work/source.mp4
+work/transcript.json
+clips/*.mp4
+clips/clip-*-cover.jpg
+clips/preview-*.jpg
+__pycache__/
+*.pyc

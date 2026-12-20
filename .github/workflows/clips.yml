@@ -1,0 +1,123 @@
+name: clips
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "clips.json"
+      - "scripts/**"
+      - ".github/workflows/clips.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clips
+  cancel-in-progress: false
+
+env:
+  VIDEO_ID: hUYP14z7zOQ
+  VIDEO_URL: https://www.youtube.com/watch?v=hUYP14z7zOQ
+
+jobs:
+  make-clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Install Python packages
+        run: |
+          python3 -m pip install --quiet --upgrade pip
+          python3 -m pip install --quiet faster-whisper pillow numpy yt-dlp opencv-python-headless
+
+      - name: Restore cached video, transcript and model
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            work/source.mp4
+            work/transcript.json
+            ~/.cache/huggingface
+          key: clips-${{ env.VIDEO_ID }}-v1-${{ github.run_id }}
+          restore-keys: |
+            clips-${{ env.VIDEO_ID }}-v1-
+
+      - name: Download video
+        run: |
+          mkdir -p work
+          if [ ! -s work/source.mp4 ]; then
+            rm -f work/source.mp4 work/source.mp4.part
+            ok=0
+            for args in "youtube:player_client=android_vr" "youtube:player_client=tv" "youtube:player_client=web_safari" "youtube:player_client=default,web_safari,android,ios"; do
+              echo "trying $args"
+              if yt-dlp --no-progress -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]/bv*+ba/b" \
+                   --merge-output-format mp4 --extractor-args "$args" -o "work/source.mp4" "$VIDEO_URL" \
+                   && [ -s work/source.mp4 ]; then
+                ok=1
+                break
+              fi
+            done
+            if [ "$ok" != "1" ]; then
+              yt-dlp --no-progress -f "bv*+ba/b" --merge-output-format mp4 -o "work/source.mp4" "$VIDEO_URL"
+            fi
+          fi
+          ls -la work/
+
+      - name: Transcribe
+        run: |
+          if [ ! -s work/transcript.json ]; then
+            python3 scripts/transcribe.py work/source.mp4 --out work --model small
+          fi
+          head -5 work/transcript.txt || true
+
+      - name: Cut clips
+        run: |
+          if [ -f clips.json ]; then
+            todo="$(python3 scripts/missing.py)"
+            echo "to render: $todo"
+            if [ -n "$todo" ]; then
+              python3 scripts/make_clips.py clips.json --transcript work/transcript.json --out clips --only "$todo"
+              python3 scripts/missing.py --mark "$todo"
+            fi
+          else
+            echo "no clips.json yet"
+          fi
+
+      - name: Publish clips as release assets
+        if: hashFiles('clips/manifest.json') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view clips >/dev/null 2>&1 || gh release create clips --title "Clips" --notes "Vertical clips with captions"
+          gh release upload clips clips/*.mp4 clips/*-cover.jpg clips/contact-sheet.jpg clips/manifest.json --clobber
+
+      - name: Commit transcript and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add work/transcript.txt work/peaks.txt clips/manifest.json clips/contact-sheet.jpg clips/spec-state.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update transcript and clip manifest"
+            git push
+          fi
+
+      - name: Save cached video, transcript and model
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            work/source.mp4
+            work/transcript.json
+            ~/.cache/huggingface
+          key: clips-${{ env.VIDEO_ID }}-v1-${{ github.run_id }}
