@@ -63,16 +63,14 @@ jobs:
             docker run --name bgutil-provider -d --init -p 127.0.0.1:4416:4416 brainicism/bgutil-ytdlp-pot-provider || true
           fi
 
-      - name: Fetch video and captions
+      - name: Fetch video
         run: |
           python3 scripts/fetch_video.py
           ls -la work/
 
-      - name: Transcribe (only if no captions were found)
+      - name: Transcribe with Whisper
         run: |
-          if [ ! -s work/transcript.json ]; then
-            python3 scripts/transcribe.py work/source.mp4 --out work --model small
-          fi
+          python3 scripts/transcribe.py work/source.mp4 --out work --engine local --model small
           head -5 work/transcript.txt || true
 
       - name: Cut clips and publish each batch

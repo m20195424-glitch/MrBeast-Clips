@@ -1,12 +1,6 @@
 name: clips
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "clips.json"
-      - "scripts/**"
-      - ".github/workflows/clips.yml"
   workflow_dispatch:
 
 permissions:

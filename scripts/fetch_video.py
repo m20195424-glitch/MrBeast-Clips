@@ -266,14 +266,7 @@ def main():
     vtmp = os.path.join(WORK, "video.part")
     atmp = os.path.join(WORK, "audio.part")
 
-    # 1. Captions first: quick, and the clip cutter only needs the video later.
-    if not os.path.exists(os.path.join(WORK, "transcript.json")):
-        words, source = fetch_captions()
-        if words:
-            duration = max(w["end"] for w in words)
-            write_transcript(words, source, duration)
-
-    # 2. The video.
+    # The video. The transcript comes from Whisper on the audio (transcribe.py), not captions.
     if not os.path.isfile(video):
         how, need_merge = via_invidious(vtmp, atmp)
         if how and how.endswith("muxed"):
@@ -299,11 +292,6 @@ def main():
     if not os.path.isfile(video):
         die("could not download the video from Invidious or yt-dlp (see the log above)")
     log(f"  source video ready: {os.path.getsize(video) / 1e6:.1f} MB")
-
-    # 3. Peaks / duration need the video: refresh the transcript files written earlier.
-    if os.path.exists(os.path.join(WORK, "transcript.json")):
-        data = json.load(open(os.path.join(WORK, "transcript.json"), encoding="utf-8"))
-        write_transcript(data["words"], data.get("source", "captions"), data.get("duration") or 0)
     log("done")
 
 
